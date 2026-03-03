@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Nesters PDX</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--beige:#d8cebf;--black:#111;}
+body{font-family:'Libre Baskerville',serif;margin:0;color:#111;}
+nav{text-align:center;padding:25px 20px 15px;}
+nav img{height:55px;}
+.nav-links a{margin:0 20px;font-size:14px;}
+.divider{width:60%;height:1px;background:#111;margin:20px auto;}
+.section{max-width:700px;margin:80px auto;padding:0 20px;}
+input,select,textarea{
+  width:100%;
+  padding:12px;
+  margin-bottom:20px;
+  border:1px solid #ccc;
+  font-family:'Libre Baskerville',serif;
+}
+button{
+  background:var(--black);
+  color:white;
+  padding:14px 28px;
+  border:none;
+  cursor:pointer;
+}
+footer{text-align:center;padding:50px 20px;background:var(--beige);margin-top:80px;}
+</style>
+</head>
+<body>
+
+<nav>
+<img src="logo.png">
+<div class="nav-links">
+<a href="index.html">HOME</a>
+<a href="services.html">SERVICES</a>
+<a href="blog.html">BLOG</a>
+<a href="contact.html">CONTACT</a>
+</div>
+<div class="divider"></div>
+</nav>
+
+<div class="section">
+<h1>Request Appointment</h1>
+
+<form name="contact" method="POST" data-netlify="true">
+<input type="hidden" name="form-name" value="contact">
+
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="email" name="email" placeholder="Email Address" required>
+<input type="tel" name="phone" placeholder="Phone Number">
+<input type="date" name="due-date">
+<select name="service">
+<option value="">Select Service</option>
+<option>Nesting Collection</option>
+<option>Baby Ready</option>
+<option>Postpartum Care Package</option>
+</select>
+<textarea name="message" rows="5" placeholder="Tell us more..."></textarea>
+
+<button type="submit">Submit Request</button>
+</form>
+
+</div>
+
+<footer>
+503.550.4407<br>
+nesterspdx@gmail.com
+</footer>
+
+</body>
+</html>

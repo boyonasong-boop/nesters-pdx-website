@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nesters PDX | Baby Prep & Postpartum Support</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --beige: #d8cebf;
+  --black: #111111;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Libre Baskerville', serif;
+  color: var(--black);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav {
+  text-align: center;
+  padding: 25px 20px 15px;
+  background: var(--white);
+}
+
+nav img {
+  height: 55px;
+}
+
+.nav-links {
+  margin-top: 15px;
+}
+
+.nav-links a {
+  margin: 0 20px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.divider {
+  width: 60%;
+  height: 1px;
+  background: var(--black);
+  margin: 20px auto;
+}
+
+.hero {
+  position: relative;
+  height: 90vh;
+  background: url('hero.jpg') center 30%/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(216, 206, 191, 0.78);
+}
+
+.hero-content {
+  position: relative;
+  color: var(--white);
+  max-width: 900px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  background: var(--black);
+  color: var(--white);
+  padding: 14px 28px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.section {
+  padding: 90px 20px;
+  text-align: center;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section h2 {
+  font-size: 34px;
+  margin-bottom: 25px;
+  font-weight: 400;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.service-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.service-card h3 {
+  margin: 20px 0 10px;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.price {
+  margin-bottom: 15px;
+}
+
+.service-card button {
+  background: var(--beige);
+  border: none;
+  padding: 12px 20px;
+  font-family: 'Libre Baskerville', serif;
+  cursor: pointer;
+}
+
+.press {
+  padding: 60px 20px;
+  background: var(--beige);
+  text-align: center;
+}
+
+.press h4 {
+  letter-spacing: 2px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.press p {
+  font-size: 20px;
+}
+
+footer {
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 14px;
+  background: var(--white);
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <img src="logo.png" alt="Nesters PDX Logo">
+  <div class="nav-links">
+    <a href="index.html">HOME</a>
+    <a href="services.html">SERVICES</a>
+    <a href="blog.html">BLOG</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+  <div class="divider"></div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>For Moms & Moms-To-Be</h1>
+    <p>Personalized Baby Prep. Peaceful Homes. Confident Beginnings.</p>
+    <p>In-Home Baby Preparation & Postpartum Support<br>
+    Serving Portland Metro + Virtual Nationwide</p>
+    <button onclick="location.href='contact.html'">Request Appointment</button>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Motherhood deserves preparation — not overwhelm.</h2>
+  <p>
+  While your OB-GYN and doula focus on your health and well-being, Nesters PDX prepares your home with care and expertise. 
+  Every bottle sanitized, every drawer organized, every detail thoughtfully arranged — so you can welcome your baby with calm confidence.
+  </p>
+</section>
+
+<section class="section">
+  <h2>Our Services</h2>
+  <div class="services-grid">
+
+    <div class="service-card">
+      <img src="nesting.jpg" alt="Nesting Collection">
+      <h3>The Nesting Collection</h3>
+      <p class="price">Starting at $395</p>
+      <button onclick="location.href='services.html'">View Details</button>
+    </div>
+
+    <div class="service-card">
+      <img src="babyready.jpg" alt="Baby Ready">
+      <h3>Baby Ready</h3>
+      <p class="price">$250</p>
+      <button onclick="location.href='services.html'">View Details</button>
+    </div>
+
+    <div class="service-card">
+      <img src="postpartum.jpg" alt="Postpartum Care">
+      <h3>The Nesters Care Package</h3>
+      <p class="price">$150</p>
+      <button onclick="location.href='services.html'">View Details</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="press">
+  <h4>FEATURED IN</h4>
+  <p>USA News &nbsp;&nbsp; | &nbsp;&nbsp; Women’s Insider</p>
+</section>
+
+<footer>
+  Portland Metro In-Home Services<br>
+  Virtual Nationwide<br><br>
+  503.550.4407<br>
+  nesterspdx@gmail.com
+</footer>
+
+</body>
+</html>
